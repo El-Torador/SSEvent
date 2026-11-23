@@ -4,8 +4,9 @@
 export const HOME = './';
 export const DEVIS = './devis.html';
 
-export const LOGO = 'images/logo.svg';
-export const LOGO_FOOTER = 'images/logo-footer.svg';
+// Le header et le footer utilisent la même version du logo (avec « Agency » et la signature).
+export const LOGO = 'images/logo-footer.svg';
+export const LOGO_FOOTER = LOGO;
 
 export const PITCH = 'Chaque détail compte. Nous créons des expériences uniques, conçues pour sublimer chacun de vos moments.';
 

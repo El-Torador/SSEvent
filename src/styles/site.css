@@ -20,3 +20,7 @@ html { scroll-behavior: smooth; }
   background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-md);
 }
 .quote-aside__help { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid var(--line); }
+
+/* Logo du header : version complète (plus haute que large), sur plaque blanche à coins légèrement arrondis. */
+.ss-header__brand { border-radius: var(--radius-sm); }
+.ss-header__brand .ss-plate { border-radius: var(--radius-sm); padding: var(--space-1) var(--space-2); }

@@ -50,7 +50,7 @@
   --radius-sm: 4px;
   --radius-md: 12px;
   --radius-pill: 999px;
-  --font-sans: Outfit, "Century Gothic", system-ui, sans-serif;
+  --font-sans: "Comic Sans MS", "Comic Neue", cursive; /* Comic Neue (Google Fonts) quand Comic Sans n'est pas installé */
   --font-script: Hurricane, "Segoe Script", cursive;
 }
 .display { font-family: var(--font-sans); font-size: 64px; line-height: 68px; font-weight: 600; letter-spacing: -0.02em; }
